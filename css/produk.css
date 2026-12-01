@@ -1,58 +1,114 @@
-.Produk-card {
+.Produk-bawah .row {
+  --bs-gutter-x: 40px;
+  --bs-gutter-y: 40px;
+}
+
+.produk-atas {
+  padding: 64px 0 16px;
+}
+
+.produk-atas .judul2 {
+  padding: 0;
+}
+
+.container-fluid.produk-lebar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.produk-besar,
+.produk-kecil {
+  background: #fffefb;
+  border: 1px solid rgba(31, 38, 32, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(31, 38, 32, 0.06);
+}
+
+.produk-besar {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
   width: 100%;
-  max-width: 400px;
-  margin: 0 auto;
-  height: 392px;
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 6px 6px rgba(0, 0, 0, 0.25);
-  overflow: hidden;
+}
+
+.produk-besar img {
+  width: 100%;
+  flex: 1;
+  min-height: 380px;
+  object-fit: cover;
+}
+
+.produk-kecil {
+  display: flex;
+  flex: 1;
+}
+
+.produk-kecil img {
+  width: 180px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.produk-isi {
+  padding: 24px;
+}
+
+.produk-kecil .produk-isi {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.produk-isi h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2620;
+  margin-bottom: 8px;
+}
+
+.produk-besar .produk-isi h2 {
+  font-size: 28px;
+  color: #386641;
+}
+
+.produk-isi p {
+  color: #4d5750;
+  margin: 0;
+}
+
+.produk-besar,
+.produk-kecil {
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease;
 }
 
-.Produk-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 6px 6px rgba(0, 0, 0, 0.35);
-}
-.Produk-card img {
-  width: 100%;
-  height: 250px;
-  margin: 0;
-  object-fit: cover;
-  display: block;
-  border-radius: 0;
-  flex-shrink: 0;
+.produk-besar:hover,
+.produk-kecil:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(31, 38, 32, 0.12);
 }
 
-.Produk-card h2,
-.Produk-card p {
-  color: black;
-  font-weight: normal;
-  padding: 12px 0 12px 0;
-  font-size: medium;
+.produk-besar img,
+.produk-kecil img {
+  transition: transform 0.4s ease;
 }
 
-.Produk-card h2 {
-  margin: 0;
+.produk-besar:hover,
+.produk-kecil:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(31, 38, 32, 0.12);
 }
 
-.Produk-card p {
-  font-size: 80%;
-  margin-top: auto;
-}
+@media (max-width: 576px) {
+  .produk-kecil {
+    flex-direction: column;
+  }
 
-.Produk-bawah .container-fluid {
-  padding-left: clamp(20px, 3.5vw, 50px);
-  padding-right: clamp(20px, 3.5vw, 50px);
-}
-
-.Produk-bawah .row {
-  --bs-gutter-x: 40px;
-  --bs-gutter-y: 40px;
+  .produk-kecil img {
+    width: 100%;
+    height: 200px;
+  }
 }
