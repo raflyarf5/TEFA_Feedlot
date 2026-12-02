@@ -1,3 +1,18 @@
+.container-fluid.layanan-lebar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.layanan-atas {
+  padding: 64px 0 16px;
+}
+
+.layanan-atas .judul2 {
+  padding: 0;
+}
+
 .layanan-daftar {
   max-width: 1200px;
   margin: 0 auto;
@@ -66,21 +81,6 @@
   text-align: center;
   margin-top: 20px;
   color: black;
-}
-
-.container-fluid.layanan-lebar {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding-left: 24px;
-  padding-right: 24px;
-}
-
-.layanan-atas {
-  padding: 64px 0 16px;
-}
-
-.layanan-atas .judul2 {
-  padding: 0;
 }
 
 /* ===== Tampilan HP ===== */

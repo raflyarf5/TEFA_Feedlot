@@ -1,64 +1,68 @@
 /* Hubungi Kami */
+.container-fluid.hubungi-lebar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
 .kontak-atas {
-  background: #ffffff;
-  text-align: center;
-  margin: 0;
+  padding: 64px 0 16px;
 }
 
-.kontak-bawah .container-fluid {
-  padding-left: clamp(20px, 3.5vw, 58px);
-  padding-right: clamp(20px, 3.5vw, 58px);
+.kontak-atas .judul2 {
+  padding: 0;
 }
 
-.kontak-kiri {
+.kontak-bawah {
+  padding-bottom: 80px;
+}
+
+.kontak-bawah .row {
+  --bs-gutter-x: 48px;
+  row-gap: 32px;
+}
+
+.hubungi-item {
   display: flex;
-  flex-direction: column;
+  gap: 16px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(31, 38, 32, 0.1);
+}
+
+.hubungi-item:last-child {
+  border-bottom: 1px solid rgba(31, 38, 32, 0.1);
+}
+
+.hubungi-item i {
+  color: #386641;
+  font-size: 20px;
+}
+
+.hubungi-item h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2620;
+  margin: 0 0 4px;
+}
+
+.hubungi-item p {
+  color: #4d5750;
   margin: 0;
 }
 
-.kontak-map {
-  width: 100%;
-  height: 476px;
-  border: 0;
+.hubungi-peta {
+  height: 100%;
+  min-height: 380px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: #386641;
+  border-style: solid;
+}
+.hubungi-peta iframe {
   display: block;
-  border-radius: 10px;
-  padding: 10px;
-  background: white;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-}
-
-.teks {
-  font-size: 20px;
-  font-weight: 400;
-  line-height: 28px;
-  margin-top: 24px;
-  color: black;
-  padding: 6px 0 24px 100px;
-  font-family: inherit;
-}
-
-.subteks {
-  font-family: inherit;
-  font-size: 16px;
-  line-height: 19px;
-  color: black;
-  width: 300px;
-  padding: 6px 0 6px 100px;
-}
-
-/* ===== Tampilan HP ===== */
-@media (max-width: 768px) {
-  .kontak-map {
-    height: 320px;
-  }
-
-  .teks {
-    margin-top: 8px;
-    padding: 6px 0 4px;
-  }
-
-  .subteks {
-    width: auto;
-    padding: 4px 0 8px;
-  }
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: 0;
 }
