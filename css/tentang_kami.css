@@ -1,101 +1,10 @@
-.tentang-atas {
-  background: #ffffff;
-  text-align: center;
-}
-
-.judul2 {
-  font-size: 40px;
-  font-weight: 700;
-  color: #386641;
-}
-
-.tentang-gambar {
+/* Konten memenuhi lebar halaman */
+main .container,
+main .container-fluid {
   width: 100%;
-  height: 600px;
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 6px 6px rgba(0, 0, 0, 0.25);
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.tentang-isi .container-fluid {
-  padding-left: clamp(20px, 3.5vw, 58px);
-  padding-right: clamp(20px, 3.5vw, 58px);
-}
-
-.tentang-gambar:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 6px 6px rgba(0, 0, 0, 0.35);
-}
-
-.tentang-gambar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 10px;
-}
-.tentang-isi h2 {
-  font-size: 32px;
-  font-weight: 700;
-  color: #1f2937;
-}
-
-.tentang-isi h3 {
-  font-size: 20px;
-  font-weight: 700;
-  color: #1f2937;
-  margin-top: 32px;
-}
-
-.tentang-isi p {
-  margin-top: 8px;
-  font-size: 16px;
-  line-height: 1.6;
-  color: #4b5563;
-}
-
-/** card **/
-
-.galeri-bawah {
-  background: #f8f9fa;
-  padding: 60px 0;
-}
-
-.galeri-bawah .container-fluid {
-  padding-left: clamp(20px, 3.5vw, 50px);
-  padding-right: clamp(20px, 3.5vw, 50px);
-}
-
-.galeri-bawah .row {
-  --bs-gutter-x: 40px;
-  --bs-gutter-y: 40px;
-}
-
-.galeri-card {
-  width: 100%;
-  max-width: 400px;
-  margin: 0 auto;
-  aspect-ratio: 1 / 1;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 6px 6px rgba(0, 0, 0, 0.25);
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.galeri-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 6px 6px rgba(0, 0, 0, 0.35);
-}
-
-.galeri-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+  max-width: 1500px;
+  padding-left: clamp(20px, 4vw, 60px);
+  padding-right: clamp(20px, 4vw, 60px);
 }
 /* ===== Tampilan HP ===== */
 @media (max-width: 768px) {
@@ -107,10 +16,6 @@
     font-size: 26px;
   }
 }
-
-
-
-/* ===== Reset & variabel ===== */
 
 
 body {
@@ -140,83 +45,70 @@ h1, h2, h3 {
 }
 
 /* HERO */
-.hero {
+.tentang-atas {
   padding: 28px 0 24px;
 }
 
 
-.hero-inner {
+.tentang-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 32px;
 }
 
-.hero-teks h1 {
-  font-size: 34px;
+.tentang-teks h1 {
+  font-size: 50px;
   font-weight: 700;
+  color: #386641;
 }
 
-.hero-teks p {
-  font-size: 13px;
-  color: var(--teks-lembut);
+.tentang-teks p {
+  font-size: 30px;
+  color: #386641;
   margin-top: 6px;
 }
 
-.hero-foto {
-  width: 300px;
-  height: 100px;
-  flex-shrink: 0;
-  border-radius: var(--radius);
-  overflow: hidden;
-  cursor: pointer;
-}
-
-.hero-foto:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.35);
-  }
-
 /*  SEJARAH*/
-.sejarah {
-  padding: 24px 0 56px;
-}
-
-.sejarah-inner {
-  display: flex;
+.sejarah .container {
+  display: grid ;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
   align-items: center;
-  justify-content: space-between;
-  gap: 48px;
-}
-
-.sejarah-teks {
-  flex: 1;
-  max-width: 440px;
 }
 
 .sejarah-teks h2 {
-  font-size: 20px;
-  font-weight: 600;
-  margin-bottom: 14px;
+  margin: 0 0 16px;
+  font-size: 50px;
+  line-height: 1.25;
+  color: #386641;
 }
 
 .sejarah-teks p {
-  font-size: 13px;
-  color: var(--teks-lembut);
+  margin: 0;
+  line-height: 1.75;
 }
 
-.sejarah-foto {
-  width: 340px;
-  height: 180px;
-  flex-shrink: 0;
-  border-radius: var(--radius);
-  overflow: hidden;
+.sejarah-foto img {
+  display: block;
+  width: 100% ;
+  height: 320px ;
+  object-fit: cover;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.sejarah-foto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.35);
 }
 
 /* VISI & MISI */
 .visi {
   background-color: var(--latar-band);
   padding: 44px 0;
+  margin-top: 24px;
+  background-color: rgb(230, 230, 230);
 }
 
 .visi-grid {
@@ -229,49 +121,86 @@ h1, h2, h3 {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 14px;
+  font-size: 30px;
   font-weight: 600;
   margin-bottom: 10px;
+  color: #386641;
 }
 
 .visi-item p {
-  font-size: 12px;
-  color: var(--teks-lembut);
+  font-size: 18px;
+  color: #386641;
 }
 
 /*GALERI */
+
+.galeri .container {
+  width: 100%;
+  max-width: 1500px;
+  padding-left: clamp(20px, 4vw, 60px);
+  padding-right: clamp(20px, 4vw, 60px);
+}
+
 .galeri {
   padding: 48px 0 64px;
 }
 
 .galeri h2 {
-  font-size: 22px;
+  font-size: 40px;
   font-weight: 600;
   margin-bottom: 20px;
+  color: #386641;
 }
 
-/* 3 kolom: foto besar (2fr) + 2 kolom kecil (1fr 1fr), 2 baris */
-.galeri-grid {
+/* ===== Galerigridnya ===== */
+.galeri .galeri-foto {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr;
-  grid-template-rows: 200px 200px;
-  gap: 10px;
+  grid-template-rows: repeat(2, 200px);  
+  gap: 14px;
+  background: none;
+  box-shadow: none;
+  padding: 0;
 }
 
-.galeri-item {
-  min-height: 0;          /* cegah item melebihi tinggi baris */
+.galeri .galeri-item {
+  margin: 0;
   overflow: hidden;
-  border-radius: var(--radius);
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
-/* Posisi tiap foto */
-.item-1 { grid-column: 1;   grid-row: 1 / 3; }  /* besar, 2 baris */
-.item-2 { grid-column: 2;   grid-row: 1; }
-.item-3 { grid-column: 3;   grid-row: 1; }
-.item-4 { grid-column: 2;   grid-row: 2; }
-.item-5 { grid-column: 3;   grid-row: 2; }
+.galeri .galeri-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  cursor: pointer;
+  transition: 
+  transform 0.25s ease, 
+  box-shadow 0.25ss ease;
+}
 
-/* ===== RESPONSIVE ===== */
+.galeri .item-1 {
+  grid-row: span 2;
+}
+
+.galeri .galeri-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+
+}
+
+.galeri .galeri-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+
 @media (max-width: 768px) {
   .hero-inner,
   .sejarah-inner {
