@@ -30,8 +30,9 @@
 
 .tombol-tk {
   color: white;
-  background-color: #386641;
+  background-color: #3c7a4e;
   border-radius: 24px;
+  padding: 12px 24px 12px 24px;
 }
 
 .tombol-tk:hover {
