@@ -80,7 +80,7 @@
 .layanan-card {
   width: 100%;
   max-width: 400px;
-  margin: 0 auto 20px;
+  margin: 0 auto;
   overflow: hidden;
   border-radius: 12px;
   padding: 0;
@@ -196,7 +196,7 @@
   text-align: center;
   width: 100%;
   max-width: 370px;
-  margin: 0px auto;
+  margin: 0px;
   height: 392px;
   background: white;
   border-radius: 10px;
